@@ -53,7 +53,7 @@ TEST_F(DecodeTest, Branches) {
   struct BranchDecodeResult {
     uint32_t valid, opcode, rs1, rs2, imm, alu_op, negate_alu_lsb;
 
-    bool operator==(const BranchDecodeResult &other) const = default;
+    bool operator==(const BranchDecodeResult &) const = default;
   };
   std::vector<std::pair<uint32_t, BranchDecodeResult>> test_cases = {
       // beq x6, x7, 0x456
