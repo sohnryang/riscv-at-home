@@ -79,12 +79,10 @@ TEST_F(DecodeTest, Branches) {
   for (auto &[inst, expected] : test_cases) {
     component->inst = inst;
     step();
-    EXPECT_EQ(expected,
-              BranchDecodeResult(
-                  {(uint32_t)component->valid, (uint32_t)component->opcode,
-                   (uint32_t)component->rs1, (uint32_t)component->rs2,
-                   (uint32_t)component->imm, (uint32_t)component->alu_op,
-                   (uint32_t)component->negate_alu_lsb}));
+    EXPECT_EQ(expected, BranchDecodeResult({component->valid, component->opcode,
+                                            component->rs1, component->rs2,
+                                            component->imm, component->alu_op,
+                                            component->negate_alu_lsb}));
   }
 
   std::vector<uint32_t> invalid_insts = {0b10'00000'1100011,
