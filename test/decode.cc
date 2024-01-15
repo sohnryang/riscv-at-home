@@ -1,7 +1,6 @@
 #include <gtest/gtest.h>
 
 #include <cstdint>
-#include <tuple>
 #include <utility>
 #include <vector>
 
