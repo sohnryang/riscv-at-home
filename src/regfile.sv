@@ -24,4 +24,3 @@ module regfile (
     read_data2 = regs[read_idx2];
   end
 endmodule
-// vim: set ft=verilog:

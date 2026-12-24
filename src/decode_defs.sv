@@ -13,4 +13,3 @@
 `define SIZE_BYTE 2'b00
 `define SIZE_HALF 2'b01
 `define SIZE_WORD 2'b10
-// vim: set ft=verilog:

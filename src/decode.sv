@@ -11,8 +11,8 @@ module decode (
     output reg [1:0] load_store_size,
     output reg load_high
 );
-  `include "alu_defs.v"
-  `include "decode_defs.v"
+  `include "alu_defs.sv"
+  `include "decode_defs.sv"
 
   wire [2:0] funct3;
   wire [6:0] funct7, opcode_int;
@@ -149,4 +149,3 @@ module decode (
     endcase
   end
 endmodule
-// vim: set ft=verilog:

@@ -4,7 +4,7 @@ module alu (
     input [31:0] in2,
     output reg [31:0] out
 );
-  `include "alu_defs.v"
+  `include "alu_defs.sv"
 
   always @(*) begin
     case (op)
@@ -23,4 +23,3 @@ module alu (
     endcase
   end
 endmodule
-// vim: set ft=verilog:

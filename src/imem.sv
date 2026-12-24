@@ -8,4 +8,3 @@ module imem (
     inst = regs[addr];
   end
 endmodule
-// vim: set ft=verilog:
